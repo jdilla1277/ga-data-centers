@@ -1,0 +1,346 @@
+{
+ "org/bloomingdale-city-council": {
+  "name": "Bloomingdale",
+  "level": "city",
+  "county": "Chatham",
+  "region": "coastal",
+  "ll": [
+   32.132,
+   -81.299
+  ],
+  "ends": [
+   "2027-02-16",
+   "Feb 16"
+  ]
+ },
+ "org/chatham-county-board-of-commissioners": {
+  "name": "Chatham County",
+  "level": "county",
+  "county": "Chatham",
+  "region": "coastal",
+  "ends": [
+   "2027-02-13",
+   "about Feb 13"
+  ]
+ },
+ "org/savannah-city-council": {
+  "name": "Savannah",
+  "level": "city",
+  "county": "Chatham",
+  "region": "coastal",
+  "ll": [
+   32.081,
+   -81.091
+  ],
+  "clip": "sav",
+  "ends": [
+   "2027-04-12",
+   "about mid-April"
+  ]
+ },
+ "org/garden-city-city-council": {
+  "name": "Garden City",
+  "level": "city",
+  "county": "Chatham",
+  "region": "coastal",
+  "ll": [
+   32.114,
+   -81.154
+  ]
+ },
+ "org/pembroke-city-council": {
+  "name": "Pembroke",
+  "level": "city",
+  "county": "Bryan",
+  "region": "coastal",
+  "ll": [
+   32.136,
+   -81.624
+  ],
+  "ends": [
+   "2027-03-15",
+   "about mid-March"
+  ]
+ },
+ "org/long-county-board-of-commissioners": {
+  "name": "Long County",
+  "level": "county",
+  "county": "Long",
+  "region": "coastal"
+ },
+ "org/effingham-county-board-of-commissioners": {
+  "name": "Effingham County",
+  "level": "county",
+  "county": "Effingham",
+  "region": "coastal",
+  "clip": "eff"
+ },
+ "org/bulloch-county-board-of-commissioners": {
+  "name": "Bulloch County",
+  "level": "county",
+  "county": "Bulloch",
+  "region": "coastal",
+  "clip": "bul",
+  "ends": [
+   "2027-07-01",
+   "Jul 1"
+  ]
+ },
+ "org/statesboro-city-council": {
+  "name": "Statesboro",
+  "level": "city",
+  "county": "Bulloch",
+  "region": "coastal",
+  "ll": [
+   32.449,
+   -81.783
+  ]
+ },
+ "org/clayton-county-board-of-commissioners": {
+  "name": "Clayton County",
+  "level": "county",
+  "county": "Clayton",
+  "region": "metro",
+  "clip": "cl",
+  "ends": [
+   "2027-06-30",
+   "Jun 30"
+  ]
+ },
+ "org/dekalb-county-board-of-commissioners": {
+  "name": "DeKalb County",
+  "level": "county",
+  "county": "DeKalb",
+  "region": "metro",
+  "clip": "dek",
+  "ends": [
+   "2027-03-30",
+   "Mar 30"
+  ]
+ },
+ "org/union-city-city-council": {
+  "name": "Union City",
+  "level": "city",
+  "county": "Fulton",
+  "region": "metro",
+  "ll": [
+   33.587,
+   -84.542
+  ],
+  "ends": [
+   "2027-05-31",
+   "May 31"
+  ]
+ },
+ "org/east-point-city-council": {
+  "name": "East Point",
+  "level": "city",
+  "county": "Fulton",
+  "region": "metro",
+  "ll": [
+   33.68,
+   -84.44
+  ],
+  "clip": "ep",
+  "ends": [
+   "2027-01-12",
+   "Jan 12"
+  ]
+ },
+ "org/kennesaw-city-council": {
+  "name": "Kennesaw",
+  "level": "city",
+  "county": "Cobb",
+  "region": "metro",
+  "ll": [
+   34.023,
+   -84.615
+  ],
+  "ends": [
+   "2027-04-03",
+   "about Apr 3"
+  ]
+ },
+ "org/marietta-city-council": {
+  "name": "Marietta",
+  "level": "city",
+  "county": "Cobb",
+  "region": "metro",
+  "ll": [
+   33.953,
+   -84.55
+  ],
+  "ends": [
+   "2027-12-31",
+   "Dec 31, 2027"
+  ]
+ },
+ "org/atlanta-city-council": {
+  "name": "Atlanta",
+  "level": "city",
+  "county": "Fulton",
+  "region": "metro",
+  "ll": [
+   33.749,
+   -84.388
+  ]
+ },
+ "org/cobb-county-board-of-commissioners": {
+  "name": "Cobb County",
+  "level": "county",
+  "county": "Cobb",
+  "region": "metro"
+ },
+ "org/coweta-county-board-of-commissioners": {
+  "name": "Coweta County",
+  "level": "county",
+  "county": "Coweta",
+  "region": "metro",
+  "ends": [
+   "2027-01-12",
+   "Jan 12"
+  ]
+ },
+ "org/fayetteville-city-council": {
+  "name": "Fayetteville",
+  "level": "city",
+  "county": "Fayette",
+  "region": "metro",
+  "ll": [
+   33.449,
+   -84.455
+  ],
+  "clip": "fay"
+ },
+ "org/bartow-county-sole-commissioner": {
+  "name": "Bartow County",
+  "level": "county",
+  "county": "Bartow",
+  "region": "northwest"
+ },
+ "org/floyd-county-board-of-commissioners": {
+  "name": "Floyd County",
+  "level": "county",
+  "county": "Floyd",
+  "region": "northwest"
+ },
+ "org/putnam-county-board-of-commissioners": {
+  "name": "Putnam County",
+  "level": "county",
+  "county": "Putnam",
+  "region": "middle",
+  "ends": [
+   "2027-01-19",
+   "Jan 19"
+  ]
+ },
+ "org/jefferson-county-board-of-commissioners": {
+  "name": "Jefferson County",
+  "level": "county",
+  "county": "Jefferson",
+  "region": "east"
+ },
+ "org/talbot-county-board-of-commissioners": {
+  "name": "Talbot County",
+  "level": "county",
+  "county": "Talbot",
+  "region": "middle"
+ },
+ "org/augusta-commission": {
+  "name": "Augusta-Richmond County",
+  "level": "county",
+  "county": "Richmond",
+  "region": "east",
+  "clip": "aug"
+ },
+ "org/columbia-county-board-of-commissioners": {
+  "name": "Columbia County",
+  "level": "county",
+  "county": "Columbia",
+  "region": "east",
+  "clip": "col"
+ },
+ "org/lowndes-county-board-of-commissioners": {
+  "name": "Lowndes County",
+  "level": "county",
+  "county": "Lowndes",
+  "region": "south",
+  "clip": "low"
+ },
+ "org/lincoln-county-board-of-commissioners": {
+  "name": "Lincoln County",
+  "level": "county",
+  "county": "Lincoln",
+  "region": "east",
+  "clip": "lin",
+  "ends": [
+   "2027-03-31",
+   "Mar 31"
+  ]
+ },
+ "org/walker-county-board-of-commissioners": {
+  "name": "Walker County",
+  "level": "county",
+  "county": "Walker",
+  "region": "northwest",
+  "clip": "wlk",
+  "ends": [
+   "2027-02-02",
+   "about Feb 2"
+  ]
+ },
+ "org/paulding-county-board-of-commissioners": {
+  "name": "Paulding County",
+  "level": "county",
+  "county": "Paulding",
+  "region": "northwest",
+  "clip": "pau"
+ },
+ "org/spalding-county-board-of-commissioners": {
+  "name": "Spalding County",
+  "level": "county",
+  "county": "Spalding",
+  "region": "middle",
+  "clip": "spa"
+ },
+ "org/newton-county-board-of-commissioners": {
+  "name": "Newton County",
+  "level": "county",
+  "county": "Newton",
+  "region": "metro",
+  "ends": [
+   "2027-01-14",
+   "about Jan 14"
+  ]
+ },
+ "org/roswell-city-council": {
+  "name": "Roswell",
+  "level": "city",
+  "county": "Fulton",
+  "region": "metro",
+  "ll": [
+   34.023,
+   -84.362
+  ]
+ },
+ "org/fulton-county-board-of-commissioners": {
+  "name": "Fulton County",
+  "level": "county",
+  "county": "Fulton",
+  "region": "metro",
+  "clip": "ful",
+  "other": "Valuing data centers for property tax; no zoning action in this tracker"
+ },
+ "org/city-of-rincon": {
+  "name": "Rincon",
+  "level": "city",
+  "county": "Effingham",
+  "region": "coastal",
+  "ll": [
+   32.296,
+   -81.235
+  ],
+  "clip": "rin",
+  "other": "Mayor courting a Google campus; no zoning action in this tracker"
+ }
+}
